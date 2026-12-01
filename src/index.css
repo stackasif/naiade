@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  --color-ocean-navy: #031B2B;
+  --color-abyss-blue: #062C43;
+  --color-ocean-teal: #087E8B;
+  --color-aquatic-blue: #159BB5;
+  --color-soft-cyan: #75D9E8;
+  --color-seafoam: #B4E5DC;
+}
+
+@layer base {
+  html {
+    background-color: #031B2B;
+    color: #FFFFFF;
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+  }
+
+  body {
+    background-color: #031B2B;
+    color: #FFFFFF;
+    overflow-x: hidden;
+    margin: 0;
+  }
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #031B2B;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(117, 217, 232, 0.25);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(117, 217, 232, 0.45);
+}
+
+/* Editorial vignette & subtle film grain for cinematic depth */
+.ocean-vignette {
+  background: radial-gradient(
+    ellipse at 50% 45%,
+    transparent 45%,
+    rgba(2, 14, 24, 0.55) 100%
+  );
+}
+
+@keyframes gentle-float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+.animate-gentle-float {
+  animation: gentle-float 5s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-gentle-float {
+    animation: none;
+  }
+}
