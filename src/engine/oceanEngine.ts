@@ -86,13 +86,12 @@ interface ColorStop {
 }
 
 const DEPTH_PALETTE: ColorStop[] = [
-  { p: 0.0, top: [12, 134, 152], bottom: [4, 42, 66] },
-  { p: 0.18, top: [8, 108, 126], bottom: [3, 32, 52] },
-  { p: 0.34, top: [7, 88, 108], bottom: [3, 27, 43] },
-  { p: 0.5, top: [6, 62, 92], bottom: [3, 24, 40] },
-  { p: 0.64, top: [5, 54, 68], bottom: [2, 20, 32] },
-  { p: 0.8, top: [3, 27, 43], bottom: [1, 10, 19] },
-  { p: 1.0, top: [2, 18, 31], bottom: [1, 7, 14] },
+  { p: 0.0, top: [21, 155, 181], bottom: [11, 45, 74] },
+  { p: 0.2, top: [18, 122, 150], bottom: [9, 39, 64] },
+  { p: 0.42, top: [18, 59, 85], bottom: [7, 30, 50] },
+  { p: 0.65, top: [11, 45, 74], bottom: [6, 24, 39] },
+  { p: 0.85, top: [8, 33, 55], bottom: [6, 24, 39] },
+  { p: 1.0, top: [6, 24, 39], bottom: [4, 16, 28] },
 ];
 
 function lerp(a: number, b: number, t: number): number {

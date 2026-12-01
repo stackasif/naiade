@@ -11,7 +11,7 @@ export const Preloader: React.FC<PreloaderProps> = ({ onComplete }) => {
   useEffect(() => {
     let rafId = 0;
     const start = performance.now();
-    const duration = 1250; // Fast, crisp initialization
+    const duration = 1150;
 
     const tick = (now: number) => {
       const elapsed = now - start;
@@ -22,7 +22,7 @@ export const Preloader: React.FC<PreloaderProps> = ({ onComplete }) => {
         rafId = requestAnimationFrame(tick);
       } else {
         setFading(true);
-        window.setTimeout(onComplete, 480);
+        window.setTimeout(onComplete, 450);
       }
     };
 
@@ -32,62 +32,59 @@ export const Preloader: React.FC<PreloaderProps> = ({ onComplete }) => {
 
   return (
     <div
-      className={`fixed inset-0 z-50 flex flex-col items-center justify-center bg-[#031B2B] transition-opacity duration-500 ${
-        fading ? 'opacity-0 pointer-events-none' : 'opacity-100'
+      className={`fixed inset-0 z-50 flex flex-col items-center justify-center bg-[#061827] px-6 text-center transition-opacity duration-500 ${
+        fading ? 'pointer-events-none opacity-0' : 'opacity-100'
       }`}
-      aria-label="Loading NAÏADE underwater experience"
+      aria-label="Loading Global Aquaculture 2027 Conference"
     >
-      {/* Subtle ambient radial glow */}
       <div
-        className="pointer-events-none absolute inset-0 opacity-40"
+        className="pointer-events-none absolute inset-0 opacity-45"
         style={{
           background:
-            'radial-gradient(circle at 50% 45%, rgba(21, 155, 181, 0.22), rgba(3, 27, 43, 0) 65%)',
+            'radial-gradient(circle at 50% 44%, rgba(2, 216, 233, 0.16), rgba(6, 24, 39, 0) 62%)',
         }}
       />
 
-      {/* Minimal animated fish silhouette */}
-      <div className="relative mb-7 flex items-center justify-center">
+      {/* Subtle swimming fish */}
+      <div className="relative mb-6 flex items-center justify-center">
         <svg
-          width="88"
-          height="36"
+          width="84"
+          height="34"
           viewBox="0 0 88 36"
           fill="none"
-          className="animate-gentle-float opacity-85"
+          className="animate-gentle-float"
           aria-hidden="true"
         >
           <path
             d="M72 18C61 10 47 7 34 10C24 12.5 16 17 12 18L4 11L7 18L4 25L12 18C16 19 24 23.5 34 26C47 29 61 26 72 18Z"
-            fill="url(#preloaderFish)"
+            fill="url(#gaPreloaderFish)"
           />
-          <circle cx="60" cy="16" r="1.6" fill="#031B2B" />
+          <circle cx="60" cy="16" r="1.6" fill="#061827" />
           <defs>
-            <linearGradient id="preloaderFish" x1="4" y1="18" x2="72" y2="18" gradientUnits="userSpaceOnUse">
-              <stop stopColor="#087E8B" stopOpacity="0.4" />
-              <stop offset="0.6" stopColor="#75D9E8" stopOpacity="0.85" />
-              <stop offset="1" stopColor="#B4E5DC" />
+            <linearGradient id="gaPreloaderFish" x1="4" y1="18" x2="72" y2="18" gradientUnits="userSpaceOnUse">
+              <stop stopColor="#159BB5" stopOpacity="0.45" />
+              <stop offset="0.65" stopColor="#75D9E8" stopOpacity="0.88" />
+              <stop offset="1" stopColor="#02D8E9" />
             </linearGradient>
           </defs>
         </svg>
       </div>
 
-      {/* NAÏADE Wordmark */}
-      <h1 className="font-display text-4xl tracking-[0.28em] text-white sm:text-5xl">
-        NAÏADE
-      </h1>
-      <p className="mt-2 font-mono text-[11px] tracking-[0.34em] text-[#75D9E8]/80">
-        THE DEEP END
+      <p className="font-mono text-[11px] tracking-[0.3em] text-[#02D8E9] uppercase">
+        A New Frontier for Aquaculture
       </p>
+      <h1 className="font-display mt-3 max-w-xl text-2xl font-semibold tracking-[0.06em] text-white sm:text-4xl">
+        GLOBAL AQUACULTURE 2027 CONFERENCE
+      </h1>
 
-      {/* Progress indicator */}
-      <div className="mt-10 w-56 sm:w-64">
-        <div className="h-[1px] w-full overflow-hidden bg-white/15">
+      <div className="mt-9 w-60 sm:w-72">
+        <div className="h-[2px] w-full overflow-hidden rounded-full bg-white/15">
           <div
-            className="h-full bg-gradient-to-r from-[#087E8B] via-[#75D9E8] to-[#B4E5DC] transition-[width] duration-75"
+            className="h-full bg-[#02D8E9] transition-[width] duration-75"
             style={{ width: `${progress}%` }}
           />
         </div>
-        <div className="mt-3 flex items-center justify-between font-mono text-[10px] tracking-[0.26em] text-[#B4E5DC]/75">
+        <div className="mt-3 flex items-center justify-between font-mono text-[10px] tracking-[0.24em] text-[#A7BBC9]">
           <span>PREPARING YOUR DIVE...</span>
           <span>{progress}%</span>
         </div>
