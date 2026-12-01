@@ -76,7 +76,6 @@
     rgba(6, 24, 39, 0.52) 100%
   );
   backdrop-filter: blur(16px) saturate(145%);
-  -webkit-backdrop-filter: blur(16px) saturate(145%);
   border: 1px solid rgba(117, 217, 232, 0.16);
   box-shadow:
     0 24px 60px rgba(2, 10, 19, 0.36),
@@ -90,7 +89,6 @@
     rgba(11, 45, 74, 0.18) 100%
   );
   backdrop-filter: blur(12px) saturate(135%);
-  -webkit-backdrop-filter: blur(12px) saturate(135%);
   border: none;
   transition:
     transform 280ms cubic-bezier(0.22, 1, 0.36, 1),
