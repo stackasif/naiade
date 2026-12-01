@@ -193,7 +193,7 @@ export function App() {
           className="relative flex min-h-screen flex-col justify-between px-6 pt-28 pb-8 sm:px-10 sm:pt-32 sm:pb-10"
         >
           {/* Center Hero Block */}
-          <div className="mx-auto my-auto flex w-full max-w-5xl flex-col items-center text-center">
+          <div className="section-glass mx-auto my-auto flex w-full max-w-5xl flex-col items-center rounded-3xl px-6 py-10 text-center sm:px-12 sm:py-14">
             {/* Top Circular Wave Emblem */}
             <Reveal variant="fade-in" delayMs={0}>
               <div className="mb-5 flex flex-col items-center gap-2">
@@ -365,8 +365,8 @@ export function App() {
         </section>
 
         {/* 2. INTRODUCTION — CONNECTING THE FUTURE OF AQUACULTURE */}
-        <section id="about" className="scroll-mt-24 px-6 py-24 sm:px-10">
-          <div className="mx-auto max-w-6xl">
+        <section id="about" className="scroll-mt-24 px-6 py-20 sm:px-10">
+          <div className="section-glass mx-auto max-w-6xl rounded-3xl p-7 sm:p-12">
             <Reveal variant="slide-left" delayMs={0} className="max-w-3xl">
               <p className="font-mono text-xs tracking-[0.24em] text-[#02D8E9] uppercase">
                 {EVENT_IDENTITY.brandStatement}
@@ -392,7 +392,7 @@ export function App() {
                   variant={idx === 0 ? 'slide-left' : idx === 1 ? 'fade-up' : 'slide-right'}
                   delayMs={idx * 110}
                 >
-                  <div className="h-full rounded-xl border border-white/12 bg-[#061827]/72 p-7 backdrop-blur-md">
+                  <div className="h-full card-glass rounded-xl p-7">
                     <span className="font-mono text-xs font-semibold tracking-[0.2em] text-[#02D8E9]">
                       {pillar.title}
                     </span>
@@ -407,8 +407,8 @@ export function App() {
         </section>
 
         {/* 3. EVENT AT A GLANCE */}
-        <section className="px-6 py-20 sm:px-10">
-          <div className="mx-auto max-w-6xl rounded-2xl border border-white/12 bg-[#061827]/78 p-8 backdrop-blur-md sm:p-10">
+        <section className="px-6 py-16 sm:px-10">
+          <div className="section-glass mx-auto max-w-6xl rounded-3xl p-7 sm:p-12">
             <div className="grid gap-8 lg:grid-cols-12">
               <Reveal variant="slide-left" delayMs={0} className="lg:col-span-6">
                 <p className="font-mono text-xs tracking-[0.24em] text-[#02D8E9] uppercase">
@@ -450,7 +450,7 @@ export function App() {
                 <div className="mt-5 grid grid-cols-2 gap-4">
                   {INDICATIVE_TARGETS.map((target, idx) => (
                     <Reveal key={target.label} variant="fade-up" delayMs={150 + idx * 80}>
-                      <div className="rounded-lg border border-white/10 bg-[#0B2D4A]/60 p-4">
+                      <div className="card-glass rounded-lg p-4">
                         <div className="font-display text-2xl font-bold text-[#02D8E9] sm:text-3xl">
                           {target.value}
                         </div>
@@ -465,8 +465,8 @@ export function App() {
         </section>
 
         {/* 4. WHY ATTEND? */}
-        <section className="px-6 py-24 sm:px-10">
-          <div className="mx-auto max-w-6xl">
+        <section className="px-6 py-20 sm:px-10">
+          <div className="section-glass mx-auto max-w-6xl rounded-3xl p-7 sm:p-12">
             <Reveal variant="slide-left" delayMs={0}>
               <p className="font-mono text-xs tracking-[0.24em] text-[#02D8E9] uppercase">
                 Conference Value
@@ -483,7 +483,7 @@ export function App() {
                   variant={idx % 3 === 0 ? 'slide-left' : idx % 3 === 1 ? 'fade-up' : 'slide-right'}
                   delayMs={idx * 90}
                 >
-                  <div className="h-full rounded-xl border border-white/12 bg-[#061827]/72 p-6 backdrop-blur-md">
+                  <div className="h-full card-glass rounded-xl p-6">
                     <span className="font-mono text-xs font-semibold tracking-[0.2em] text-[#02D8E9]">
                       {item.num}
                     </span>
@@ -501,8 +501,8 @@ export function App() {
         </section>
 
         {/* 5. KEY INDUSTRY THEMES */}
-        <section id="key-themes" className="scroll-mt-24 px-6 py-24 sm:px-10">
-          <div className="mx-auto max-w-6xl">
+        <section id="key-themes" className="scroll-mt-24 px-6 py-20 sm:px-10">
+          <div className="section-glass mx-auto max-w-6xl rounded-3xl p-7 sm:p-12">
             <Reveal variant="fade-up" delayMs={0}>
               <p className="font-mono text-xs tracking-[0.24em] text-[#02D8E9] uppercase">
                 Key Industry Themes
@@ -519,7 +519,7 @@ export function App() {
                   variant={idx % 2 === 0 ? 'fade-up' : 'fade-in'}
                   delayMs={idx * 90}
                 >
-                  <div className="h-full rounded-xl border border-white/12 bg-[#0B2D4A]/72 p-6 backdrop-blur-md">
+                  <div className="h-full card-glass rounded-xl p-6">
                     <span className="font-mono text-[11px] tracking-[0.2em] text-[#75D9E8]">
                       THEME 0{idx + 1}
                     </span>
@@ -535,7 +535,7 @@ export function App() {
             </div>
 
             <Reveal variant="fade-up" delayMs={180}>
-              <div className="mt-8 flex flex-wrap items-center gap-3 rounded-xl border border-white/10 bg-[#061827]/72 px-6 py-4 backdrop-blur-md">
+              <div className="mt-8 flex flex-wrap items-center gap-3 card-glass rounded-xl px-6 py-4">
                 <span className="font-mono text-xs tracking-[0.18em] text-[#75D9E8] uppercase">
                   Related Topics:
                 </span>
@@ -553,8 +553,8 @@ export function App() {
         </section>
 
         {/* 6. BUSINESS OPPORTUNITIES */}
-        <section className="px-6 py-24 sm:px-10">
-          <div className="mx-auto max-w-6xl">
+        <section className="px-6 py-20 sm:px-10">
+          <div className="section-glass mx-auto max-w-6xl rounded-3xl p-7 sm:p-12">
             <Reveal variant="slide-left" delayMs={0}>
               <p className="font-mono text-xs tracking-[0.24em] text-[#02D8E9] uppercase">
                 Commercial Value
@@ -571,7 +571,7 @@ export function App() {
                   variant={idx % 2 === 0 ? 'slide-left' : 'slide-right'}
                   delayMs={idx * 100}
                 >
-                  <div className="h-full rounded-xl border border-white/12 bg-[#061827]/74 p-7 backdrop-blur-md">
+                  <div className="h-full card-glass rounded-xl p-7">
                     <h3 className="font-display text-xl font-semibold text-[#75D9E8]">
                       {opp.title}
                     </h3>
@@ -586,8 +586,8 @@ export function App() {
         </section>
 
         {/* 7. TECHNOLOGY SHOWCASE */}
-        <section className="px-6 py-24 sm:px-10">
-          <div className="mx-auto max-w-6xl">
+        <section className="px-6 py-20 sm:px-10">
+          <div className="section-glass mx-auto max-w-6xl rounded-3xl p-7 sm:p-12">
             <Reveal variant="slide-right" delayMs={0}>
               <p className="font-mono text-xs tracking-[0.24em] text-[#02D8E9] uppercase">
                 Technology Showcase
@@ -600,7 +600,7 @@ export function App() {
             <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
               {TECHNOLOGY_SHOWCASE.map((tech, idx) => (
                 <Reveal key={tech.title} variant="fade-up" delayMs={idx * 90}>
-                  <div className="h-full rounded-xl border border-white/12 bg-[#061827]/76 p-6 backdrop-blur-md">
+                  <div className="h-full card-glass rounded-xl p-6">
                     <span className="font-mono text-[10px] tracking-[0.2em] text-[#02D8E9] uppercase">
                       {tech.category}
                     </span>
@@ -618,8 +618,8 @@ export function App() {
         </section>
 
         {/* 8. B2B MATCHMAKING */}
-        <section id="b2b-matchmaking" className="scroll-mt-24 px-6 py-24 sm:px-10">
-          <div className="mx-auto max-w-6xl rounded-2xl border border-white/12 bg-[#061827]/80 p-8 backdrop-blur-md sm:p-10">
+        <section id="b2b-matchmaking" className="scroll-mt-24 px-6 py-20 sm:px-10">
+          <div className="section-glass mx-auto max-w-6xl rounded-3xl p-7 sm:p-12">
             <Reveal variant="slide-left" delayMs={0}>
               <p className="font-mono text-xs tracking-[0.24em] text-[#02D8E9] uppercase">
                 B2B Matchmaking
@@ -655,7 +655,7 @@ export function App() {
             <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
               {MATCHMAKING_STEPS.map((item, idx) => (
                 <Reveal key={item.step} variant="fade-up" delayMs={idx * 90}>
-                  <div className="h-full rounded-lg border border-white/10 bg-[#0B2D4A]/55 p-4">
+                  <div className="h-full card-glass rounded-lg p-4">
                     <span className="font-mono text-xs font-semibold text-[#02D8E9]">
                       {item.step}
                     </span>
@@ -685,8 +685,8 @@ export function App() {
         </section>
 
         {/* 9. SPONSORSHIP AND EXHIBITION */}
-        <section id="sponsors-exhibition" className="scroll-mt-24 px-6 py-24 sm:px-10">
-          <div className="mx-auto max-w-6xl rounded-2xl border border-white/12 bg-[#0B2D4A]/78 p-8 backdrop-blur-md sm:p-12">
+        <section id="sponsors-exhibition" className="scroll-mt-24 px-6 py-20 sm:px-10">
+          <div className="section-glass mx-auto max-w-6xl rounded-3xl p-7 sm:p-12">
             <Reveal variant="slide-left" delayMs={0}>
               <p className="font-mono text-xs tracking-[0.24em] text-[#02D8E9] uppercase">
                 Sponsorship & Exhibition
@@ -710,7 +710,7 @@ export function App() {
                 'Explore exhibition opportunities',
               ].map((point, idx) => (
                 <Reveal key={point} variant="fade-up" delayMs={idx * 80}>
-                  <div className="flex h-full items-start gap-2.5 rounded-lg border border-white/10 bg-[#061827]/60 p-4 text-sm text-white">
+                  <div className="flex h-full items-start gap-2.5 card-glass rounded-lg p-4 text-sm text-white">
                     <span className="mt-1 h-2 w-2 shrink-0 rounded-full bg-[#02D8E9]" />
                     <span>{point}</span>
                   </div>
@@ -740,8 +740,8 @@ export function App() {
         </section>
 
         {/* 10. PROGRAMME / CONFERENCE CONTENT */}
-        <section id="programme" className="scroll-mt-24 px-6 py-24 sm:px-10">
-          <div className="mx-auto max-w-6xl">
+        <section id="programme" className="scroll-mt-24 px-6 py-20 sm:px-10">
+          <div className="section-glass mx-auto max-w-6xl rounded-3xl p-7 sm:p-12">
             <div className="flex flex-wrap items-end justify-between gap-4">
               <Reveal variant="slide-left" delayMs={0}>
                 <p className="font-mono text-xs tracking-[0.24em] text-[#02D8E9] uppercase">
@@ -761,7 +761,7 @@ export function App() {
             <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
               {PROGRAMME_CONTENT_AREAS.map((area, idx) => (
                 <Reveal key={area} variant="fade-up" delayMs={idx * 90}>
-                  <div className="h-full rounded-xl border border-white/12 bg-[#061827]/74 p-6 backdrop-blur-md">
+                  <div className="h-full card-glass rounded-xl p-6">
                     <span className="font-mono text-[10px] tracking-[0.2em] text-[#75D9E8] uppercase">
                       Planned Content Area 0{idx + 1}
                     </span>
@@ -777,8 +777,8 @@ export function App() {
         </section>
 
         {/* 11. WHO SHOULD ATTEND? */}
-        <section className="px-6 py-24 sm:px-10">
-          <div className="mx-auto max-w-6xl">
+        <section className="px-6 py-20 sm:px-10">
+          <div className="section-glass mx-auto max-w-6xl rounded-3xl p-7 sm:p-12">
             <Reveal variant="fade-up" delayMs={0}>
               <p className="font-mono text-xs tracking-[0.24em] text-[#02D8E9] uppercase">
                 Target Audience
@@ -795,7 +795,7 @@ export function App() {
                   variant={idx % 2 === 0 ? 'slide-left' : 'slide-right'}
                   delayMs={(idx % 6) * 75}
                 >
-                  <div className="flex items-center gap-3 rounded-lg border border-white/12 bg-[#061827]/72 px-5 py-4 backdrop-blur-md">
+                  <div className="flex items-center gap-3 card-glass rounded-lg px-5 py-4">
                     <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#02D8E9]" />
                     <span className="text-sm font-medium text-white">{group}</span>
                   </div>
@@ -806,8 +806,8 @@ export function App() {
         </section>
 
         {/* 12. VENUE AND DESTINATION */}
-        <section id="venue" className="scroll-mt-24 px-6 py-24 sm:px-10">
-          <div className="mx-auto max-w-6xl rounded-2xl border border-white/12 bg-[#061827]/78 p-8 backdrop-blur-md sm:p-10">
+        <section id="venue" className="scroll-mt-24 px-6 py-20 sm:px-10">
+          <div className="section-glass mx-auto max-w-6xl rounded-3xl p-7 sm:p-12">
             <div className="grid gap-8 lg:grid-cols-12">
               <Reveal variant="slide-left" delayMs={0} className="lg:col-span-7">
                 <p className="font-mono text-xs tracking-[0.24em] text-[#02D8E9] uppercase">
@@ -830,7 +830,7 @@ export function App() {
                   ].map((item) => (
                     <div
                       key={item.label}
-                      className="rounded-lg border border-white/10 bg-[#0B2D4A]/65 p-4"
+                      className="card-glass rounded-lg p-4"
                     >
                       <span className="font-mono text-[10px] tracking-[0.18em] text-[#75D9E8] uppercase">
                         {item.label}
@@ -844,7 +844,7 @@ export function App() {
               <Reveal
                 variant="slide-right"
                 delayMs={120}
-                className="flex flex-col justify-between gap-4 rounded-xl border border-white/10 bg-[#0B2D4A]/60 p-6 lg:col-span-5"
+                className="flex flex-col justify-between gap-4 card-glass rounded-xl p-6 lg:col-span-5"
               >
                 <div>
                   <h3 className="font-display text-lg font-semibold text-white">
@@ -865,8 +865,8 @@ export function App() {
         </section>
 
         {/* 13. ORGANISERS */}
-        <section className="px-6 py-24 sm:px-10">
-          <div className="mx-auto max-w-6xl">
+        <section className="px-6 py-20 sm:px-10">
+          <div className="section-glass mx-auto max-w-6xl rounded-3xl p-7 sm:p-12">
             <Reveal variant="fade-up" delayMs={0}>
               <p className="font-mono text-xs tracking-[0.24em] text-[#02D8E9] uppercase">
                 Organisers
@@ -883,7 +883,7 @@ export function App() {
                   variant={idx === 0 ? 'slide-left' : 'slide-right'}
                   delayMs={idx * 120}
                 >
-                  <div className="h-full rounded-xl border border-white/12 bg-[#061827]/76 p-8 backdrop-blur-md">
+                  <div className="h-full card-glass rounded-xl p-8">
                     <span className="font-mono text-xs tracking-[0.2em] text-[#02D8E9] uppercase">
                       {org.role}
                     </span>
@@ -906,8 +906,8 @@ export function App() {
         </section>
 
         {/* 14. MEDIA AND UPDATES */}
-        <section className="px-6 py-24 sm:px-10">
-          <div className="mx-auto max-w-6xl">
+        <section className="px-6 py-20 sm:px-10">
+          <div className="section-glass mx-auto max-w-6xl rounded-3xl p-7 sm:p-12">
             <Reveal variant="slide-left" delayMs={0}>
               <p className="font-mono text-xs tracking-[0.24em] text-[#02D8E9] uppercase">
                 Media & Updates
@@ -920,7 +920,7 @@ export function App() {
             <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
               {MEDIA_PLACEHOLDERS.map((item, idx) => (
                 <Reveal key={item.category} variant="fade-up" delayMs={idx * 90}>
-                  <div className="h-full rounded-xl border border-white/12 bg-[#061827]/72 p-6 backdrop-blur-md">
+                  <div className="h-full card-glass rounded-xl p-6">
                     <span className="font-mono text-[10px] tracking-[0.2em] text-[#02D8E9] uppercase">
                       {item.category}
                     </span>
@@ -934,9 +934,9 @@ export function App() {
         </section>
 
         {/* 15. CONTACT AND ENQUIRIES */}
-        <section id="contact" className="scroll-mt-24 px-6 py-24 sm:px-10">
+        <section id="contact" className="scroll-mt-24 px-6 py-20 sm:px-10">
           <Reveal variant="fade-up" delayMs={0}>
-            <div className="mx-auto max-w-4xl rounded-2xl border border-white/12 bg-[#061827]/82 p-8 backdrop-blur-md sm:p-10">
+            <div className="section-glass mx-auto max-w-4xl rounded-3xl p-7 sm:p-12">
               <p className="font-mono text-xs tracking-[0.24em] text-[#02D8E9] uppercase">
                 Contact & Enquiries
               </p>
@@ -1044,9 +1044,9 @@ export function App() {
         </section>
 
         {/* 16. REGISTER YOUR INTEREST */}
-        <section id="register-interest" className="scroll-mt-24 px-6 py-24 sm:px-10">
+        <section id="register-interest" className="scroll-mt-24 px-6 py-20 sm:px-10">
           <Reveal variant="fade-in" delayMs={0}>
-            <div className="mx-auto max-w-4xl rounded-2xl border border-[#02D8E9]/30 bg-[#0B2D4A]/84 p-8 text-center backdrop-blur-md sm:p-12">
+            <div className="section-glass mx-auto max-w-4xl rounded-3xl p-7 text-center sm:p-12">
               <p className="font-mono text-xs tracking-[0.24em] text-[#02D8E9] uppercase">
                 Expression of Interest
               </p>
